@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- VS Code Dark+ Color Palette -->
+    <color name="background">#1e1e1e</color>
+    <color name="surface">#121414</color>
+    <color name="surface_dim">#121414</color>
+    <color name="surface_bright">#383939</color>
+    <color name="surface_container">#1e2020</color>
+    <color name="surface_container_low">#1a1c1c</color>
+    <color name="surface_container_high">#282a2a</color>
+    <color name="surface_container_highest">#333535</color>
+    <color name="surface_variant">#333535</color>
+    <color name="activity_bar_bg">#292a2a</color>
+    <color name="status_bar_bg">#007acc</color>
+
+    <color name="primary">#9fcaff</color>
+    <color name="primary_container">#007acc</color>
+    <color name="on_primary">#003258</color>
+    <color name="on_primary_container">#ffffff</color>
+    <color name="primary_fixed_dim">#9fcaff</color>
+
+    <color name="secondary">#c6c6c6</color>
+    <color name="secondary_container">#454747</color>
+    <color name="on_secondary">#2f3131</color>
+    <color name="on_secondary_container">#b4b5b5</color>
+
+    <color name="tertiary">#9fcaff</color>
+    <color name="tertiary_container">#4e79a9</color>
+
+    <color name="on_surface">#e2e2e2</color>
+    <color name="on_surface_variant">#c0c7d3</color>
+    <color name="on_background">#e2e2e2</color>
+
+    <color name="outline">#8a919d</color>
+    <color name="outline_variant">#404751</color>
+
+    <!-- Syntax Colors -->
+    <color name="syntax_keyword">#C586C0</color>
+    <color name="syntax_control">#569CD6</color>
+    <color name="syntax_type">#4EC9B0</color>
+    <color name="syntax_function">#DCDCAA</color>
+    <color name="syntax_variable">#9CDCFE</color>
+    <color name="syntax_string">#CE9178</color>
+    <color name="syntax_number">#B5CEA8</color>
+    <color name="syntax_comment">#6A9955</color>
+    <color name="syntax_operator">#D4D4D4</color>
+
+    <color name="error">#ffb4ab</color>
+    <color name="editor_highlight">#0d9fcaff</color>
+
+    <!-- Splash -->
+    <color name="splash_background">#1e1e1e</color>
+    <color name="splash_icon">#007acc</color>
+</resources>

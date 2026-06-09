@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VS Code Mobile</string>
+    <string name="settings_title">Settings</string>
+    <string name="splash_title">VS Code Mobile</string>
+
+    <!-- Editor -->
+    <string name="editor_placeholder">Start coding…</string>
+    <string name="welcome_message">Welcome to VS Code Mobile</string>
+    <string name="welcome_subtitle">Open a file or folder to begin</string>
+
+    <!-- File Explorer -->
+    <string name="explorer_title">Explorer</string>
+    <string name="open_file">Open File</string>
+    <string name="open_folder">Open Folder</string>
+    <string name="new_file">New File</string>
+    <string name="new_folder">New Folder</string>
+
+    <!-- Extensions -->
+    <string name="extensions_title">Extensions</string>
+    <string name="search_extensions">Search Extensions</string>
+    <string name="install_extension">Install</string>
+    <string name="uninstall_extension">Uninstall</string>
+    <string name="installed">Installed</string>
+    <string name="popular">Popular</string>
+    <string name="recommended">Recommended</string>
+
+    <!-- Terminal -->
+    <string name="terminal_title">Terminal</string>
+
+    <!-- Settings -->
+    <string name="theme_setting">Theme</string>
+    <string name="font_size_setting">Font Size</string>
+    <string name="tab_size_setting">Tab Size</string>
+    <string name="word_wrap_setting">Word Wrap</string>
+    <string name="minimap_setting">Minimap</string>
+    <string name="auto_save_setting">Auto Save</string>
+    <string name="format_on_save_setting">Format on Save</string>
+
+    <!-- Search -->
+    <string name="search_title">Search</string>
+    <string name="search_placeholder">Search</string>
+    <string name="replace_placeholder">Replace</string>
+
+    <!-- Git -->
+    <string name="git_title">Source Control</string>
+
+    <!-- Menu -->
+    <string name="menu_file">File</string>
+    <string name="menu_edit">Edit</string>
+    <string name="menu_selection">Selection</string>
+    <string name="menu_view">View</string>
+    <string name="menu_go">Go</string>
+    <string name="menu_run">Run</string>
+    <string name="menu_terminal">Terminal</string>
+    <string name="menu_help">Help</string>
+</resources>
